@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="모던한 분위기의 개인 포트폴리오" />
+    <title>Portfolio · Your Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">본문 바로가기</a>
+
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="홈으로">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">Do it!</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          data-nav-toggle
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" data-nav>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">FRONTEND · UI · PRODUCT</p>
+            <h1 id="hero-title">
+              사용자 경험을 매끄럽게 만드는
+              <span class="accent">모던 포트폴리오</span>
+            </h1>
+            <p class="lead">
+              HTML/CSS/Vanilla JS로 만든 반응형 포트폴리오 템플릿입니다. 프로젝트를 카드로 정리하고,
+              간단한 연락 폼까지 한 페이지에서 보여줘요.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#projects">프로젝트 보기</a>
+              <a class="btn ghost" href="#contact">연락하기</a>
+            </div>
+            <div class="hero-meta" aria-label="핵심 키워드">
+              <span class="pill">Responsive</span>
+              <span class="pill">Accessible</span>
+              <span class="pill">Fast</span>
+            </div>
+
+            <div class="hero-stats" aria-label="요약 지표">
+              <div class="hero-stat">
+                <span class="hero-stat-label">Build</span>
+                <span class="hero-stat-value" data-counter data-to="12">0</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-label">Projects</span>
+                <span class="hero-stat-value" data-counter data-to="3">0</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-label">Focus</span>
+                <span class="hero-stat-value">UX</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="projects-title">Projects</h2>
+            <p class="muted">3개의 프로젝트를 카드 형태로 정리했습니다. 링크/설명을 원하는 대로 바꿔 넣으면 돼요.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-top">
+                <span class="tag">Web</span>
+                <span class="muted small">2026</span>
+              </div>
+              <h3>Focus Timer</h3>
+              <p class="muted">
+                집중 타이머 + 통계 대시보드. 로컬 스토리지에 기록하고, 빠른 입력 UX를 목표로 했습니다.
+              </p>
+              <ul class="bullets">
+                <li>키보드 중심 조작</li>
+                <li>모바일 친화 UI</li>
+                <li>빠른 로딩</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn small" href="#" aria-label="Focus Timer 데모 보기">Demo</a>
+                <a class="btn small ghost" href="#" aria-label="Focus Timer 코드 보기">Code</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag">UI</span>
+                <span class="muted small">2026</span>
+              </div>
+              <h3>Design System Mini</h3>
+              <p class="muted">
+                버튼/폼/카드 컴포넌트 패턴을 정리한 미니 디자인 시스템. 토큰 기반 스타일링을 적용했습니다.
+              </p>
+              <ul class="bullets">
+                <li>일관된 spacing</li>
+                <li>접근성 기본</li>
+                <li>다크 톤</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn small" href="#" aria-label="Design System 미리보기">Preview</a>
+                <a class="btn small ghost" href="#" aria-label="Design System 문서 보기">Docs</a>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <span class="tag">Product</span>
+                <span class="muted small">2026</span>
+              </div>
+              <h3>Travel Planner</h3>
+              <p class="muted">
+                여행 일정 카드로 드래그/정렬하는 플래너. 작은 상호작용(hover/focus/motion)에 신경 썼습니다.
+              </p>
+              <ul class="bullets">
+                <li>드래그 UX</li>
+                <li>반응형 그리드</li>
+                <li>가벼운 애니메이션</li>
+              </ul>
+              <div class="card-actions">
+                <a class="btn small" href="#" aria-label="Travel Planner 데모 보기">Demo</a>
+                <a class="btn small ghost" href="#" aria-label="Travel Planner 코드 보기">Code</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="about" aria-labelledby="about-title">
+        <div class="container about">
+          <div>
+            <h2 id="about-title">About</h2>
+            <p class="muted">
+              간단한 소개 영역입니다. 본인의 역할/강점/관심사(예: UX, 접근성, 성능 최적화)를 3~5줄로 정리해
+              넣어보세요.
+            </p>
+          </div>
+          <div class="about-grid">
+            <div class="about-card">
+              <p class="kicker">Strength</p>
+              <p class="about-value">깔끔한 UI, 빠른 피드백</p>
+            </div>
+            <div class="about-card">
+              <p class="kicker">Stack</p>
+              <p class="about-value">HTML · CSS · JS</p>
+            </div>
+            <div class="about-card">
+              <p class="kicker">Interest</p>
+              <p class="about-value">A11y · Motion · DX</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="contact-title">Contact</h2>
+            <p class="muted">폼은 프론트에서 기본 검증만 하고, 전송은 데모 동작(토스트)으로 처리했습니다.</p>
+          </div>
+
+          <form class="contact" data-contact-form novalidate>
+            <div class="field">
+              <label for="name">이름</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="고경희" required />
+              <p class="error" data-error-for="name" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">이메일</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              />
+              <p class="error" data-error-for="email" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">메시지</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="프로젝트/협업/문의 내용을 적어주세요."
+                required
+              ></textarea>
+              <p class="error" data-error-for="message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn primary" type="submit">보내기</button>
+              <p class="muted small">
+                또는 <a href="mailto:you@example.com">you@example.com</a>
+              </p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="muted small">© <span data-year></span> YourName. All rights reserved.</p>
+        <div class="footer-links">
+          <a class="muted small" href="#top">Back to top</a>
+          <a class="muted small" href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true" hidden data-toast></div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
