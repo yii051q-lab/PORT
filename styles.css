@@ -129,7 +129,7 @@ img{ max-width:100%; display:block; }
   content:"";
   position:absolute;
   inset:0;
-  background-image: url("./hero.jpg");
+  background-image: url("./images/hero.jpg");
   background-size: cover;
   background-position: center;
   transform: scale(1.02);
